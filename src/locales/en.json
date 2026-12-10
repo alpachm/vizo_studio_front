@@ -171,6 +171,13 @@
       "description": "If you enjoyed your experience at Fluya Vital, please support us with a 5-star rating and a positive comment. It helps us keep growing!",
       "reviewCta": "Go to Google Maps",
       "backCta": "Back to the wheel"
+    },
+    "unavailableModal": {
+      "ariaLabel": "Content unavailable",
+      "title": "Page unavailable",
+      "description": "The content of this page cannot be viewed. For more information, please contact Vizo Studio.",
+      "whatsappCta": "Contact via WhatsApp",
+      "homeCta": "Go to home"
     }
   },
   "HomeScreen": {

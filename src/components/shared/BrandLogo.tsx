@@ -9,6 +9,7 @@ function BrandLogo({
     className = "text-lg",
     iconClassName = "",
     monochrome = false,
+    brandNameClassName = "text-text",
 }: IBrandLogoProps) {
     const { t } = useTranslation();
 
@@ -22,7 +23,7 @@ function BrandLogo({
                 className={`h-[1em] w-auto shrink-0 ${accentClass} transition-[opacity,color] duration-300 motion-reduce:transition-none group-hover:opacity-80 ${iconClassName}`}
             />
             <span className="font-mono font-bold lowercase leading-none tracking-tight">
-                <span className="text-text transition-colors duration-500">
+                <span className={`${brandNameClassName} transition-colors duration-500`}>
                     {t("Common.brandName")}
                 </span>
                 <span className={`${accentClass} transition-colors duration-500`}>

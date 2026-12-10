@@ -13,8 +13,10 @@ import Header from "../components/FluyaVital/Header";
 import Hero from "../components/FluyaVital/Hero";
 import FluyaVitalRoulette from "../components/FluyaVital/Roulette";
 import PrizeResultModal from "../components/FluyaVital/PrizeResultModal";
+import UnavailableModal from "../components/FluyaVital/UnavailableModal";
 import PostSpinView from "../components/FluyaVital/PostSpinView";
 import Footer from "../components/FluyaVital/Footer";
+import { FLUYA_VITAL_UNAVAILABLE } from "../config/fluyaVitalUnavailable";
 import { useChristmasMode } from "../hooks/useChristmasMode";
 import { useRoulette } from "../hooks/useRoulette";
 
@@ -40,6 +42,7 @@ export const FluyaVital: React.FC<IFluyaVitalProps> = () => {
     const { isSpinning, rotation, selectedPrize, hasSpun, spinWheel, resetRoulette } =
         useRoulette();
     const isChristmas = useChristmasMode();
+    const isUnavailable = FLUYA_VITAL_UNAVAILABLE;
     const [isDesktopGarland, setIsDesktopGarland] = useState<boolean>(() =>
         typeof window !== "undefined"
             ? window.matchMedia("(min-width: 768px)").matches
@@ -186,11 +189,14 @@ export const FluyaVital: React.FC<IFluyaVitalProps> = () => {
 
             {/* Resultado del giro — se abre automáticamente al terminar la animación */}
             <PrizeResultModal
-                isOpen={isModalOpen}
+                isOpen={!isUnavailable && isModalOpen}
                 onClose={handleClose}
                 prize={selectedPrize}
                 isWinner={selectedPrize?.isPrize ?? false}
             />
+
+            {/* Modal bloqueante cuando la ruta está deshabilitada por entorno */}
+            <UnavailableModal isOpen={isUnavailable} />
         </div>
     );
 };

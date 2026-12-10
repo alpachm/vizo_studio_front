@@ -10,4 +10,6 @@ export interface IBrandLogoProps {
     iconClassName?: string;
     /** When `true`, renders the entire lockup (icon + wordmark + `.dev`) in white. */
     monochrome?: boolean;
+    /** Optional Tailwind text color class for the `vizostudio` wordmark. */
+    brandNameClassName?: string;
 }

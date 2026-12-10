@@ -123,3 +123,9 @@ export interface IUseRouletteResult {
 export interface IFluyaVitalFooterProps {
     className?: string;
 }
+
+/** Props for the non-dismissible Fluye Vital unavailable modal. */
+export interface IUnavailableModalProps {
+    /** Whether the blocking modal is currently visible. */
+    isOpen: boolean;
+}

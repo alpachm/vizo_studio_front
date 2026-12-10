@@ -171,6 +171,13 @@
       "description": "Si disfrutaste tu experiencia en Fluya Vital, apóyanos con una calificación de 5 estrellas y un comentario positivo. ¡Nos ayuda muchísimo a seguir creciendo!",
       "reviewCta": "Ir a Google Maps",
       "backCta": "Volver a la ruleta"
+    },
+    "unavailableModal": {
+      "ariaLabel": "Contenido no disponible",
+      "title": "Página no disponible",
+      "description": "El contenido de esta página no se puede visualizar. Para más información, comunicarse con Vizo Studio.",
+      "whatsappCta": "Contactar por WhatsApp",
+      "homeCta": "Ir al inicio"
     }
   },
   "HomeScreen": {
